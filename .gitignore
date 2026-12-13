@@ -1,0 +1,11 @@
+# Raw multi-GB video/audio dumps stay on D:\ locally, never in Git
+*.webm
+*.mp4
+*.mkv
+*.m4a
+*.wav
+*.mp3
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
